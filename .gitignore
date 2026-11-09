@@ -1,0 +1,25 @@
+# Temporary files
+*.tmp
+*.swp
+
+# Generated activity logs
+logs/*.log
+
+# Editor files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db# Temporary files
+*.tmp
+*.swp
+
+# Generated activity logs
+logs/*.log
+
+# Editor files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
